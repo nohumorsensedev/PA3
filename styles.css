@@ -1,0 +1,324 @@
+/* INDEX PRIMERO */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #000000;
+    color: rgb(248, 248, 248);
+    height: 100vh;
+  }
+  
+  .Cabecera {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+  }
+  
+  .Cabecera::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('img/Fondo1.jpg') no-repeat center center/cover;
+    filter: blur(6px) brightness(0.6);
+    z-index: -1;
+  }
+  
+  .TituloTxt h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 100px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+  }
+  
+  .TituloTxt p {
+    font-style: italic;
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 50px;
+  }
+  
+  .menu {
+    list-style: none;
+    padding: 0;
+    margin: 100;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+  }
+  
+  .menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  .menu a:hover {
+    color: #cc9020;
+  }
+  
+
+
+  .redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .redes img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s;
+  }
+  
+  .redes img:hover {
+    transform: scale(2);
+  }
+
+  /* DESDE ACA VA BLOG.html */
+ 
+
+
+  .Cabecera_Arriba {
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+    padding: 15px;
+    border-bottom: 2px solid #ccc;
+
+  }
+  
+  .Cabecera_Arriba h1 {
+    margin: 0;
+  }
+  
+  
+  .menu li {
+    display: inline-block;
+    margin: 0 10px;
+  }
+  
+   .Contenido_1 {
+    width: 80%;
+    margin: 30px auto;
+    text-align: left;
+  }
+  
+  .blog_img {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 8px;
+  }
+  
+  .Contenido_1 h2 {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .Contenido_1 p {
+    line-height: 1.5;
+    margin: 15px 0;
+  }
+
+  .autor {
+    width: 150px;
+    background: rgba(255,255,255,0.92);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    float: right;
+    margin-top: 460px;
+    margin-right: 100px;
+  }
+
+
+  .autor p {
+    margin: 0;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #000000;
+  }
+  .autor small {
+    display: block;
+    font-weight: 400;
+    color: #666;
+    margin-top: 4px;
+  }
+  
+  .autor_img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+  }
+  
+  .vsc_img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    border-radius: 8px;
+  }
+  
+  footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 10px;
+    background-color: #ffffff;
+    border-top: 2px solid #ccc;
+  }
+
+  footer p{
+    color: #000000;
+  }
+  
+    /* DESDE ACA VA galeria.html */
+
+  .redes img {
+    width: 40px;
+    height: 40px;
+    margin: 0 10px;
+  }
+
+  .galeria {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+  }
+  
+  .galeria_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    width: 90%;
+    max-width: 1000px;
+  }
+  
+  .galeria_grid figure {
+    background-color: #1a1a1a;
+    border-radius: 5px;
+    text-align: center;
+    transition: transform 0.3s;
+  }
+  
+  .galeria_grid figure:hover {
+    transform: scale(1.05);
+  }
+  
+  .galeria_grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .galeria_grid figcaption {
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  /*Videos desde aca */
+
+  .videos_content {
+    margin-top: 50px;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .videos_content h2 {
+    font-size: 2em;
+    font-style: italic;
+    margin-bottom: 40px;
+  }
+  
+  .videos_grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+  }
+  
+  .video iframe {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    max-width: 100%;
+  }
+
+  .video h3 {
+    margin-bottom: 10px;
+    color: #fff;
+    font-size: 1.2em;
+  }
+
+
+   /*Contactos desde aca */
+
+
+  .contenedor-contacto {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px;
+    color:rgb(255, 255, 255)
+  }
+  
+  .info-contacto, .formulario {
+    background-color: rgb(0, 0, 0);
+    border: 1px solid #d3bfa6;
+    padding: 20px;
+    width: 48%;
+    box-sizing: border-box;
+  }
+  
+  .info-contacto table {
+    border-collapse: collapse;
+    margin-bottom: 15px;
+    width: 80%; 
+    box-sizing: border-box;
+  }
+  
+  .info-contacto td {
+    padding: 30px 40px;    vertical-align: top;
+    border: 1px solid #ffffff;
+    
+  }
+  
+
+  .formulario h2 {
+    margin-bottom: 15px;
+  }
+  
+  .formulario input,
+  .formulario textarea {
+    width: 100%;
+    padding: 3px;
+    margin-bottom: 12px;
+    border: 1px solid #fffafa;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  .formulario textarea {
+    height: 100px;
+    resize: none;
+  }
+  
+  .formulario button {
+    width: 100%;
+    padding: 10px;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .mapa {
+    border: 1px solid #d3bfa6;
+    margin: 0 40px 40px 40px;
+  }
